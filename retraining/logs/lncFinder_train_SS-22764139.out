@@ -1,0 +1,200 @@
+Training set: 10728 mRNA, 10852 lncRNA
+Using cached folds: /mnt/scratch/lemasjoh/BASF/lncRNA_met_dev/retraining/outputs/train_SS/folded_v2_mrna_all.rds 
+mrna_all: 10728 folded sequences (3-row data.frame)
+Using cached folds: /mnt/scratch/lemasjoh/BASF/lncRNA_met_dev/retraining/outputs/train_SS/folded_v2_lncrna_all.rds 
+lncrna_all: 10852 folded sequences (3-row data.frame)
++ Check the format of sequences. 2026-12-11 19:55:52
+
++ Calculating frequencies of Secondary structure:
+- Processing sequences.
+- Calculating frequencies of acguD k = 4
+
+  Non-coding sequences
+  5000 sequences completed.
+  10000 sequences completed.
+  Completed.
+
+  Coding sequences
+  5000 sequences completed.
+  10000 sequences completed.
+  Completed.
+
+- Calculating frequencies of acguACGU k = 3
+
+  Non-coding sequences
+  5000 sequences completed.
+  10000 sequences completed.
+  Completed.
+
+  Coding sequences
+  5000 sequences completed.
+  10000 sequences completed.
+  Completed.
+
++ Calculating frequencies of DNA k = 6
+- Processing CDs sequences.
+- Calculating frequencies.
+
+  Non-coding sequences
+  5000 sequences completed.
+  10000 sequences completed.
+  Completed.
+
+  Coding sequences
+  5000 sequences completed.
+  10000 sequences completed.
+  Completed.
+
++ Frequencies calculation completed. 2026-12-11 19:58:45
++ Extract features of non-coding sequences.
++ Check the format of sequences. 2026-12-11 19:58:45
+
++ Extracting secondary structure features:
+- Processing sequences.
+- LogDist.acguD k = 4
+- LogDist.acguACGU k = 3
+- MFE
+- Percentage of Unpair-Pair
+
++ Extracting sequence and EIIP features:
+- ORF and LogDist.Seq k = 6
+- EIIP
+
++ Feature extraction completed. 2026-12-11 19:59:02
+
++ Extract features of protein-coding sequences.
++ Check the format of sequences. 2026-12-11 19:59:02
+
++ Extracting secondary structure features:
+- Processing sequences.
+- LogDist.acguD k = 4
+- LogDist.acguACGU k = 3
+- MFE
+- Percentage of Unpair-Pair
+
++ Extracting sequence and EIIP features:
+- ORF and LogDist.Seq k = 6
+- EIIP
+
++ Feature extraction completed. 2026-12-11 19:59:23
+
++ SVM.tune processing.
+- gamma = 0.03125, Cost = 1
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9842425   0.8442404 0.9146436 0.9206443 0.8291443
+- gamma = 0.03125, Cost = 4
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9873752   0.8447065 0.9164508 0.9224246 0.8327589
+- gamma = 0.03125, Cost = 8
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9892185   0.8447993 0.9174239 0.9233907 0.8347051
+- gamma = 0.03125, Cost = 16
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9906932   0.8439604 0.9177484 0.9237762 0.8353524
+- gamma = 0.03125, Cost = 24
+        Sensitivity Specificity Accuracy F.Measure     Kappa
+Ave.Res   0.9914303   0.8431216 0.917702 0.9237878 0.8352582
+- gamma = 0.03125, Cost = 32
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9916145   0.8428422 0.9176557 0.9237627 0.8351651
+- gamma = 0.0625, Cost = 1
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9835051   0.8455454 0.9149215 0.9208307 0.8297025
+- gamma = 0.0625, Cost = 4
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9863616   0.8450792 0.9161264 0.9220734 0.8321109
+- gamma = 0.0625, Cost = 8
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9882971   0.8447064 0.9169143 0.9228928 0.8336857
+- gamma = 0.0625, Cost = 16
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9890341   0.8445199 0.9171923 0.9231856 0.8342412
+- gamma = 0.0625, Cost = 24
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9902319   0.8438675 0.9174702 0.9235074 0.8347958
+- gamma = 0.0625, Cost = 32
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9905084   0.8434947 0.9174239 0.9234877 0.8347025
+- gamma = 0.125, Cost = 1
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res    0.982215   0.8460118 0.9145047 0.9203782 0.8288698
+- gamma = 0.125, Cost = 4
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9851638   0.8457319 0.9158485 0.9217489 0.8315563
+- gamma = 0.125, Cost = 8
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9861774   0.8450793 0.9160337 0.9219804 0.8319257
+- gamma = 0.125, Cost = 16
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9874676   0.8439607 0.9161264 0.9221562 0.8321089
+- gamma = 0.125, Cost = 24
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9874676   0.8439606 0.9161265 0.9221562 0.8321089
+- gamma = 0.125, Cost = 32
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9865461   0.8426557 0.9150143 0.9211324 0.8298823
+- gamma = 0.25, Cost = 1
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res    0.978621   0.8475964 0.9134851 0.9192295 0.8268343
+- gamma = 0.25, Cost = 4
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9802797    0.846664 0.9138558 0.9196725 0.8275736
+- gamma = 0.25, Cost = 8
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9794504   0.8461045 0.9131606 0.9190138 0.8261824
+- gamma = 0.25, Cost = 16
+        Sensitivity Specificity  Accuracy F.Measure    Kappa
+Ave.Res   0.9781597   0.8447998 0.9118629 0.9177998 0.823585
+- gamma = 0.25, Cost = 24
+        Sensitivity Specificity Accuracy F.Measure     Kappa
+Ave.Res   0.9760403   0.8442405 0.910519 0.9164862 0.8208968
+- gamma = 0.25, Cost = 32
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9752109   0.8434016 0.9096849 0.9157037 0.8192273
+- gamma = 0.5, Cost = 1
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9696824   0.8467576 0.9085732 0.9143154 0.8170114
+- gamma = 0.5, Cost = 4
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res    0.966273   0.8470371 0.9069974 0.9126828 0.8138616
+- gamma = 0.5, Cost = 8
+        Sensitivity Specificity Accuracy F.Measure     Kappa
+Ave.Res   0.9615739   0.8456386 0.903939 0.9096659 0.8077442
+- gamma = 0.5, Cost = 16
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9525436   0.8461977 0.8996758 0.9052262 0.7992231
+- gamma = 0.5, Cost = 24
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9482129   0.8458249 0.8973126 0.9028091 0.7944983
+- gamma = 0.5, Cost = 32
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9436972    0.846384 0.8953197 0.9006775 0.7905164
+- gamma = 1, Cost = 1
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9493183   0.8477831 0.8988421 0.9042259 0.7975601
+- gamma = 1, Cost = 4
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9360486   0.8464781 0.8915202 0.8966878 0.7829228
+- gamma = 1, Cost = 8
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9178955   0.8473174 0.8828085 0.8873723 0.7655157
+- gamma = 1, Cost = 16
+        Sensitivity Specificity  Accuracy F.Measure    Kappa
+Ave.Res   0.9007557   0.8485288 0.8747918 0.8785871 0.749502
+- gamma = 1, Cost = 24
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.8858276   0.8509521 0.8684898 0.8713714 0.7369205
+- gamma = 1, Cost = 32
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.8756908   0.8519776 0.8639021 0.8661677 0.7277601
+
+Best Result:
+$ g = 0.03125; C = 16
+        Sensitivity Specificity  Accuracy F.Measure     Kappa
+Ave.Res   0.9906932   0.8439604 0.9177484 0.9237762 0.8353524
+
++ Training the model on the Full Dataset.
+
++ SVM.tune completed.
++ Process completed.
+Done: final run

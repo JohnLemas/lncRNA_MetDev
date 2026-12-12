@@ -1,0 +1,35 @@
+#!/bin/bash --login
+#SBATCH --job-name=lncFinder_train_SS
+#SBATCH --cpus-per-task=32
+#SBATCH --mem=64G
+#SBATCH --time=1-00:00:00
+#SBATCH --output=/mnt/scratch/lemasjoh/BASF/lncRNA_met_dev/repo/retraining/logs/%x-%j.out
+
+# ------------ Order of operations ------------- #
+# ---------------------------------------------- #
+# 1. Submit the split run (no --final). It folds 
+#    everything, trains on 80%, and writes 
+#    heldout_mrna.rds, heldout_lncrna.rds, 
+#    Plant_model_SS_split.rds, and 
+#    frequencies_SS_split.rds.
+#
+# 2. Run eval_heldout.R (with the two updated 
+#    readRDS lines). Expect roughly MCC 0.84 and 
+#    specificity around 0.83.
+#
+# 3. Submit the --final run in the same directory.
+#    It reuses the folds and writes 
+#    Plant_model_SS_final.rds and 
+#    frequencies_SS_final.rds.
+# ---------------------------------------------- #
+
+set -euo pipefail
+BASE="/mnt/scratch/lemasjoh/BASF/lncRNA_met_dev/repo/retraining"
+TRAIN="${BASE}/LncRNA-retraining/data/training"   # must sit under a bound dir
+
+singularity exec --bind "${BASE}" --bind "$(dirname "$TRAIN")" \
+    "${BASE}/images/lncfinder.sif" \
+    Rscript "${BASE}/scripts/train_lncfinder_ss.R" \
+        --mrna "${TRAIN}/mRNA.fasta" --lncrna "${TRAIN}/lncRNA.fasta" \
+        --outdir "${BASE}/outputs/train_SS" --cores "$SLURM_CPUS_PER_TASK" \
+        --final
