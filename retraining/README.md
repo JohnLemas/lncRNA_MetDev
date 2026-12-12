@@ -8,8 +8,12 @@ use in a container.
 
 - Model files: `Plant_model_SS_final.rds` + `frequencies_SS_final.rds` (always used as a pair)
 - Requires **LncFinder 1.1.6** (the version used for training) and ViennaRNA's `RNAfold`
-- Original data and method: **<authors / paper / repo URL: fill in>**. Please cite them.
-  Check their license before redistributing the model.
+- Original data and method:\
+Tian, X.-C. et al. Plant-LncPipe: a computational pipeline providing significant improvement in
+plant lncRNA identification. Horticulture Research 11, uhae041 (2024)
+
+Repository:
+[LncRNA-retraining](https://github.com/xuechantian/LncRNA-retraining)
 
 ## Training data
 
