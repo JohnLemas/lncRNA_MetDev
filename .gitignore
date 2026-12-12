@@ -9,6 +9,7 @@ synteny/
 *pdf
 *ncbi_dataset/
 *ncbi_dataset.zip
+retraining/
 
 # --- Carry over from IWGC lncRNA Pipeline --- #
 scripts/Plant-LncRNA-pipeline-v2/
